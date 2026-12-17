@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Garden | Authentic Indian Food</title>
+    <meta name="description" content="Discover delicious Indian food at Spice Garden. Explore our menu and order online.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">🌿 Spice Garden</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">AUTHENTIC INDIAN CUISINE</p>
+            <h1>Good Food.<br>Great Moments.</h1>
+            <p>
+                Experience the taste of authentic Indian spices,
+                freshly prepared with love.
+            </p>
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section class="about section" id="about">
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=900"
+                alt="Indian food served on a plate">
+        </div>
+
+        <div class="about-content">
+            <p class="tagline">OUR STORY</p>
+            <h2>Welcome to Spice Garden</h2>
+            <p>
+                We believe great food brings people together.
+                Our chefs prepare delicious meals using fresh
+                ingredients and traditional Indian spices.
+            </p>
+            <p>
+                From flavourful biryani to tasty starters,
+                every dish is made to create a memorable experience.
+            </p>
+            <a href="#contact" class="btn">Visit Us</a>
+        </div>
+    </section>
+
+    <!-- Menu section -->
+    <section class="menu section" id="menu">
+        <div class="section-heading">
+            <p class="tagline">TASTE THE DIFFERENCE</p>
+            <h2>Our Popular Menu</h2>
+            <p>Freshly prepared favourites for every food lover.</p>
+        </div>
+
+        <div class="menu-container">
+
+            <article class="food-card">
+                <img
+                    src="https://images.unsplash.com/photo-1563379091339-03246963d96c?w=700"
+                    alt="Chicken biryani">
+                <div class="food-info">
+                    <h3>Chicken Biryani</h3>
+                    <p>Traditional aromatic rice with spices.</p>
+                    <div class="food-bottom">
+                        <span>₹220</span>
+                        <a class="order-btn" href="#" data-food="Chicken Biryani">Order</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img
+                    src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=700"
+                    alt="Butter chicken">
+                <div class="food-info">
+                    <h3>Butter Chicken</h3>
+                    <p>Creamy and delicious Indian curry.</p>
+                    <div class="food-bottom">
+                        <span>₹250</span>
+                        <a class="order-btn" href="#" data-food="Butter Chicken">Order</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img
+                    src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700"
+                    alt="Indian samosas">
+                <div class="food-info">
+                    <h3>Veg Samosa</h3>
+                    <p>Crispy outside, tasty inside.</p>
+                    <div class="food-bottom">
+                        <span>₹60</span>
+                        <a class="order-btn" href="#" data-food="Veg Samosa">Order</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section class="contact section" id="contact">
+        <p class="tagline">COME AND VISIT</p>
+        <h2>Let's Enjoy Good Food!</h2>
+        <p>Address: Chennai, Tamil Nadu</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Opening Hours: 11 AM – 11 PM</p>
+
+        <a
+            href="https://wa.me/6385159447"
+            class="btn"
+            target="_blank"
+            rel="noopener">
+            Contact on WhatsApp
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Spice Garden. Demo website for portfolio.</p>
+        <p>Made with ❤️ by Your Name</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
